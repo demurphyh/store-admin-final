@@ -2,7 +2,7 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <img src="/bestbuy_logo.png" alt="Best Buy Logo">
       </a>
       Admin Portal
     </div>
@@ -40,8 +40,8 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #a00000;
-  color: #fff;
+  background-color: #0051e8d7;
+  color: #000000;
   padding-top: 0.5rem;
   padding-left: 1rem;
   padding-right: 1rem;
